@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>多益核心單字卡</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="多益單字卡"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f0f10">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--bg:#0f0f10;--s1:#1c1c1e;--s2:#2c2c2e;--s3:#3a3a3c;--ink:#f5f5f7;--mute:#a9a9b0;--no:#ff7a66;--mid:#ffd447;--yes:#74e0b6}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"SF Pro Text","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow:hidden;touch-action:manipulation}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;border-radius:12px;background:var(--s2);padding:0 14px}
+select,input[type=search]{min-height:44px;border:0;border-radius:12px;background:var(--s2);padding:0 12px;font-size:16px}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{height:100%;max-width:393px;margin:auto;display:flex;flex-direction:column;padding:max(10px,env(safe-area-inset-top)) 0 0;background:var(--bg)}
+@media(min-width:500px) and (min-height:900px){main{height:852px;margin-top:calc(50vh - 426px);border-radius:36px;overflow:hidden;box-shadow:0 0 0 1px var(--s3)}}
+.pad{padding-inline:16px}.lv{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:var(--s1);border-radius:13px;padding:3px;flex:1}.lv button{background:none;padding:0;min-height:40px;border-radius:10px;color:var(--mute);font-weight:600}.lv [aria-pressed=true]{background:#f5f5f7;color:#111}
+.row{display:flex;gap:8px;align-items:center}.ib{width:44px;padding:0;display:grid;place-items:center;flex:none}.ib svg{width:22px;height:22px}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;scrollbar-width:none;flex:none}#chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:6px;padding:0 12px;min-height:44px;border-radius:99px;font-size:15px;background:var(--s1)}.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}.chip[aria-pressed=true]{background:#f5f5f7;color:#111}
+</style>
+<style>
+#cover{position:fixed;inset:0;z-index:9;background:#0f0f10;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(24px,env(safe-area-inset-top)) 28px max(28px,env(safe-area-inset-bottom));text-align:center}
+#cover svg{width:min(290px,72vw);height:auto;max-height:44vh}#cover h2{font-size:40px;line-height:1.1;margin:18px 0 8px;font-weight:800}#cover p{margin:0;color:var(--mute)}#cover button{margin-top:34px;width:min(320px,100%);min-height:58px;border-radius:18px;background:#f5f5f7;color:#111;font-size:19px;font-weight:700}
+</style>
+<div id="cover"><svg viewBox="0 0 300 300" role="img" aria-label="三張單字卡"><g transform="rotate(-15 150 230)"><rect x="70" y="52" width="160" height="196" rx="24" fill="#ff7a66"/></g><g transform="rotate(-2 150 230)"><rect x="70" y="52" width="160" height="196" rx="24" fill="#ffd447"/></g><g transform="rotate(11 150 230)"><rect x="70" y="52" width="160" height="196" rx="24" fill="#74e0b6"/><path d="M106 134v32M128 112v76M150 92v116M172 118v64M194 137v26" stroke="#111" stroke-width="11" stroke-linecap="round"/></g></svg><h2>多益單字卡</h2><p>核心、800 分、900 分，各 30 天</p><button id="go">開始練習</button></div>
+<main><h1>多益單字卡</h1>
+<div class="pad row"><div class="lv" id="lv" role="group" aria-label="程度"><button data-l="core">核心單字</button><button data-l="800">800 分</button><button data-l="900">900 分</button></div><button class="ib" id="gear" aria-label="設定" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></div>
+<style>
+#set{margin:10px 16px 0;padding:12px;background:var(--s1);border-radius:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:center;flex:none}#set .tg{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}#set .tg button{flex:1 1 auto;padding:0 10px;font-size:15px}#set [aria-pressed=true]{background:#f5f5f7;color:#111}#set p{grid-column:1/-1;margin:0;color:var(--mute);font-size:13px}#set select{width:100%}
+</style>
+<div id="set" hidden><div class="tg"><button id="shuf">隨機順序</button><button id="auto">自動發音</button><button id="dir">看中文想英文</button></div><label for="voice">語音</label><select id="voice"></select><label for="spd">速度</label><select id="spd"><option value="0.7">慢</option><option value="0.9" selected>正常</option><option value="1.1">快</option></select><p>單字聽寫自你的音檔。詞性、中文和搭配由 Claude 撰寫，非書中原文。</p><div class="tg"><button id="bk">複製進度備份</button><button id="rs">還原進度</button></div><div id="rb" class="tg" hidden><input id="rt" type="text" aria-label="備份內容" placeholder="貼上備份內容" style="flex:1;min-height:44px;border:0;border-radius:12px;background:var(--s2);padding:0 12px;font-size:16px"><button id="ro" style="flex:none">還原</button></div></div>
+<div class="pad row" id="ctl" style="margin-top:10px"><button class="ib" id="dp" aria-label="前一天">‹</button><select id="day" aria-label="選擇 Day" style="flex:1;text-align:center;text-align-last:center;font-weight:600"></select><button class="ib" id="dn" aria-label="後一天">›</button></div>
+<div id="chips"></div>
+<style>
+section{flex:1;min-height:0;display:flex;flex-direction:column}.sc{overflow-y:auto;-webkit-overflow-scrolling:touch}
+#card{flex:1;min-height:0;margin:0 16px;background:var(--s1);border-radius:24px;padding:16px 20px;display:flex;flex-direction:column;cursor:pointer;overflow-y:auto}
+.top{display:flex;justify-content:space-between;gap:10px;color:var(--mute);font-size:14px;flex:none}.top b{color:var(--c);font-weight:600}
+.word{font-size:var(--z,44px);font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em;overflow-wrap:break-word}
+.front{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center}.zh{font-size:26px;font-weight:600;line-height:1.4;margin:0}
+.back{padding-top:14px}.back .word{font-size:min(var(--z,34px),34px)}.hd{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pos{color:var(--mute);font-weight:600;font-size:17px}.mean{font-size:22px;font-weight:600;margin:10px 0 12px;line-height:1.4}
+.spk{background:#f5f5f7;color:#111;display:inline-flex;align-items:center;gap:8px;border-radius:99px;font-weight:600;flex:none}.spk svg{width:20px;height:20px}.spk.r1{width:48px;height:48px;padding:0;justify-content:center}.on{background:var(--s3)!important;color:#fff!important}
+.co{display:flex;align-items:center;gap:12px;border-top:1px solid var(--s3);padding:8px 0}.co button,.r>button{background:var(--s2);padding:0;width:44px;border-radius:50%;flex:none;display:grid;place-items:center}.co svg,.r svg{width:18px;height:18px}.co b{display:block;font-size:17px;font-weight:600;line-height:1.35}.co span{color:var(--mute);font-size:15px}
+.src,.hint{color:var(--mute);font-size:13px;margin:8px 0 0}.hint{text-align:center;font-size:14px}
+.rate{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 16px 0;flex:none}.rate button{min-height:58px;font-size:18px;font-weight:700;color:#111;background:var(--c);border-radius:16px}.rate .cur{box-shadow:inset 0 0 0 3px #111,0 0 0 2px var(--c)}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 16px 0;flex:none}
+#msg{color:var(--mute);font-size:13px;margin:6px 16px 0;flex:none}#msg:empty{display:none}
+</style>
+<section id="vCard"><div id="card"><p class="hint" style="margin:auto">載入單字中…</p></div>
+<div class="rate" id="rate"><button data-s="1" style="--c:var(--no)">不會</button><button data-s="2" style="--c:var(--mid)">不熟</button><button data-s="3" style="--c:var(--yes)">會</button></div>
+<div class="nav"><button id="prev">上一張</button><button id="next">下一張</button></div></section>
+<style>
+#rows{margin:10px 16px;background:var(--s1);border-radius:18px;padding:2px 14px}.r{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--s3)}.r:first-child{border:0}
+.r b{font-size:18px}.r em{font-style:normal;color:var(--mute);font-size:13px;margin-left:6px}.r p{margin:0}.r small{color:var(--mute);font-size:14px;display:block}
+.dots{grid-column:2;display:flex;gap:6px}.dots button{flex:1;padding:0;font-size:14px}.dots .cur{background:var(--c);color:#111;font-weight:700}#more{margin:0 16px 14px;flex:none}
+#dg{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 16px}#dg button{background:var(--s1);border-radius:16px;padding:12px 14px;text-align:left}#dg b{font-size:18px}#dg small{display:block;color:var(--mute);font-size:13px}.st{display:flex;height:8px;border-radius:9px;overflow:hidden;background:var(--s3);margin:7px 0}.st i{background:var(--c)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);flex:none;margin-top:10px;border-top:1px solid var(--s2);padding:4px 16px max(8px,env(safe-area-inset-bottom))}.tabs button{background:none;color:var(--mute);font-size:15px}.tabs [aria-pressed=true]{color:#fff;font-weight:700}
+</style>
+<section id="vList" hidden><div class="pad row"><input id="q" type="search" placeholder="搜尋三組單字，英文或中文" aria-label="搜尋單字" style="flex:1"></div><div class="sc"><div id="rows"></div><button id="more" style="width:calc(100% - 32px)">顯示更多</button></div></section>
+<section id="vDays" class="sc" hidden><div id="dg"></div></section>
+<p id="msg" role="status"></p>
+<nav class="tabs"><button id="tCard">單字卡</button><button id="tList">列表</button><button id="tDays">進度</button></nav>
+</main>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
+const ICO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>'
+const N={0:'未分類',1:'不會',2:'不熟',3:'會'},C={0:'#a9a9b0',1:'var(--no)',2:'var(--mid)',3:'var(--yes)'}
+let W=[],P={},deck=[],at=0,flip=false,done=false,view='Card',shown=60,store=null,uid='',tts=null
+const LN={core:'核心',800:'800 分',900:'900 分'},FN={core:['核心單字基本學習 Day',''],800:['新制多益滿分單字 Day','-2 800分單字'],900:['新制多益滿分單字 Day','-3 900分單字']}
+let S={lv:'core',day:'1',f:'all',shuf:false,auto:false,dir:false,voice:'',spd:'0.9'}
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+Object.assign(S,ls('toeic-set')||{});P=ls('toeic-p')||{}
+const st=w=>P[w.id]?.[0]||0,save=()=>ls('toeic-set',S),lvW=()=>W.filter(w=>w.l===S.lv),dayW=()=>S.day==='all'?lvW():W.filter(w=>w.l===S.lv&&w.d==S.day),key=w=>(w.l==='core'?'':'l'+w.l)+'day'+w.d
+const pass=w=>S.f==='all'||(S.f==='weak'?st(w)===1||st(w)===2:st(w)==S.f)
+const mm=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
+
+// 發音：先用裝置內建英文語音，沒有時改用 Claude 語音
+const syn=window.speechSynthesis
+const voices=()=>(syn?.getVoices()||[]).filter(v=>/^en/i.test(v.lang)&&!/Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy/i.test(v.name))
+function fillV(){const v=voices(),o=v.map(x=>[x.voiceURI,x.name.replace(/^Microsoft |^Google /,'')+'（'+x.lang+'）']);if(tts)o.push(['claude','Claude 語音'])
+ $('voice').innerHTML=o.length?o.map(([a,b])=>`<option value="${esc(a)}">${esc(b)}</option>`).join(''):'<option value="">尋找英文語音中…</option>'
+ const us=v.filter(x=>/en[-_]US/i.test(x.lang)),d=us.find(x=>/Ava|Allison|Samantha|Aria|Jenny|Google US|Zira/i.test(x.name))||us.find(x=>x.default)||us[0]||v[0];$('voice').value=o.some(x=>x[0]===S.voice)?S.voice:d?d.voiceURI:tts?'claude':''}
+let lit=null
+function off(){lit?.classList.remove('on');lit=null}
+async function viaClaude(t){try{await tts.speak(t,{rate:+S.spd,language:'en'})}catch(e){if(e?.code==='rate_limited')say('發音太頻繁，請稍等再試。')}off()}
+let tk=0
+function speak(t,b){off();lit=b||null;lit?.classList.add('on');const me=++tk,id=$('voice').value,v=voices().find(x=>x.voiceURI===id)
+ if(v){syn.cancel();const u=new SpeechSynthesisUtterance(t);let ok=false;u.voice=v;u.lang=v.lang;u.rate=+S.spd;u.onstart=()=>ok=true;u.onend=()=>{if(me===tk)off()}
+  u.onerror=e=>{if(me===tk&&!/interrupted|canceled/.test(e.error)){ok=true;tts?viaClaude(t):fail()}}
+  syn.speak(u);setTimeout(()=>{if(!ok&&me===tk){syn.cancel();tts?viaClaude(t):fail()}},2500)}
+ else if(tts)viaClaude(t);else fail()}
+function fail(){off();say('這個裝置找不到英文語音，請換用 Chrome 或 Edge 開啟。')}
+function say(t){$('msg').textContent=t}
+if(syn)syn.onvoiceschanged=fillV
+
+function build(keep){const id=keep&&deck[at]?.id;deck=dayW().filter(pass);if(S.shuf)for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+ at=Math.max(0,deck.findIndex(w=>w.id===id));flip=done=false}
+function chips(){const a=dayW(),n=s=>a.filter(w=>st(w)===s).length
+ $('chips').innerHTML=[['all','全部',a.length],['0',N[0],n(0)],['1',N[1],n(1)],['2',N[2],n(2)],['3',N[3],n(3)],['weak','不會＋不熟',n(1)+n(2)]].map(([k,t,c])=>`<button class="chip" data-f="${k}" aria-pressed="${S.f===k}">${C[k]?`<i style="--c:${C[k]}"></i>`:''}${t} <b>${c}</b></button>`).join('')}
+const z=w=>{const m=Math.max(...w.w.split(' ').map(x=>x.length));return Math.min(48,Math.floor(300/(m*.56)),w.w.length>18?34:48)}
+const SPK=(t,l)=>`<button class="spk ${l?'':'r1'}" data-say="${esc(t)}" aria-label="播放發音">${ICO}${l||''}</button>`
+function card(){const w=deck[at],c=$('card');$('rate').hidden=done||!w;c.scrollTop=0
+ if(done||!w){const a=dayW(),n=s=>a.filter(x=>st(x)===s).length,k=n(1)+n(2)
+  c.innerHTML=`<div class="front"><p class="zh">${done?'這一輪練完了':'這個分類目前沒有單字'}</p><p class="hint">${LN[S.lv]}${S.day==='all'?'　全部':'　Day '+S.day}<br>會 ${n(3)}　不熟 ${n(2)}　不會 ${n(1)}</p>${k?`<button class="spk" data-go="weak">複習不會＋不熟（${k}）</button>`:''}<button class="spk" data-go="all">重看全部</button></div>`;return}
+ const top=`<div class="top"><span>${LN[w.l]}　Day ${w.d}${w.s?'　'+esc(w.s):''}</span><span><b style="--c:${C[st(w)]}">${N[st(w)]}</b>　${at+1}／${deck.length}</span></div>`,f=FN[w.l]
+ c.style.setProperty('--z',z(w)+'px')
+ c.innerHTML=top+(flip?`<div class="back"><div class="hd"><h2 class="word" lang="en">${esc(w.w)}</h2>${SPK(w.say||w.w)}</div><p class="mean">${w.p?`<span class="pos">${esc(w.p)}</span>　`:''}${esc(w.m)}</p>${w.c.map(([e,z])=>`<div class="co"><button data-say="${esc(e)}" aria-label="播放 ${esc(e)}">${ICO}</button><div><b lang="en">${esc(e)}</b><span>${esc(z)}</span></div></div>`).join('')}<p class="src">音檔：${f[0]}${String(w.d).padStart(2,'0')}${f[1]}.mp3，${mm(w.t)}${w.q?'<br>拼字待確認，請重聽這一段':''}</p></div>`
+  :`<div class="front">${S.dir?`<p class="zh"><span class="pos">${esc(w.p)}</span><br>${esc(w.m)}</p>`:`<h2 class="word" lang="en">${esc(w.w)}</h2>${SPK(w.say||w.w,'播放發音')}`}</div><p class="hint">點卡片翻面，左右滑換張</p>`)
+ for(const b of $('rate').children)b.classList.toggle('cur',b.dataset.s==st(w))}
+function sayNow(){const w=deck[at];if(w&&!done)speak(w.say||w.w,$('card').querySelector('.spk'))}
+function show(auto){card();if(auto&&S.auto&&(!S.dir||flip))sayNow()}
+function move(n){if(done&&n<0){done=false;return show(1)}if(at+n>=deck.length)done=true;else at=Math.max(0,at+n);flip=false;show(1)}
+function turn(){if(done||!deck[at])return;flip=!flip;show(S.dir&&flip)}
+const wait={}
+function mark(w,s){P[w.id]=[s,Date.now()];ls('toeic-p',P);push(key(w));chips()}
+function push(d){if(!store)return;clearTimeout(wait[d]);wait[d]=setTimeout(async()=>{const m={};for(const w of W)if(key(w)===d&&P[w.id])m[w.id]=P[w.id]
+ try{await store.doc(`data/users/${uid}/${d}`).set({m})}catch(e){say('進度已存在這台裝置，雲端同步暫時失敗。')}},700)}
+function list(){const q=$('q').value.trim().toLowerCase(),a=(q?W.filter(w=>w.w.toLowerCase().includes(q)||w.m.includes(q)):dayW()).filter(pass)
+ $('rows').innerHTML=a.slice(0,shown).map(w=>`<div class="r"><button data-say="${esc(w.say||w.w)}" aria-label="播放 ${esc(w.w)}">${ICO}</button><div><p><b lang="en">${esc(w.w)}</b><em>${esc(w.p)}　${LN[w.l]} Day ${w.d}</em></p><p>${esc(w.m)}</p><small>${w.c.map(x=>esc(x[0])+' '+esc(x[1])).join('；')}</small></div><div class="dots">${[1,2,3].map(s=>`<button data-id="${esc(w.id)}" data-s="${s}" style="--c:${C[s]}" class="${st(w)===s?'cur':''}">${N[s]}</button>`).join('')}</div></div>`).join('')||'<p>沒有符合的單字。</p>'
+ $('more').hidden=a.length<=shown}
+function days(){$('dg').innerHTML=[...new Set(lvW().map(w=>w.d))].map(d=>{const a=lvW().filter(w=>w.d===d),n=s=>a.filter(w=>st(w)===s).length;return`<button data-d="${d}"><b>Day ${d}</b><span class="st">${[3,2,1].map(s=>`<i style="--c:${C[s]};width:${n(s)/a.length*100}%"></i>`).join('')}</span><small>會 ${n(3)}／${a.length}</small><small>不熟 ${n(2)}　不會 ${n(1)}</small></button>`}).join('')}
+function render(){for(const v of['Card','List','Days']){$('v'+v).hidden=v!==view;$('t'+v).setAttribute('aria-pressed',v===view)}$('ctl').hidden=$('chips').hidden=view==='Days';for(const b of $('lv').children)b.setAttribute('aria-pressed',b.dataset.l===S.lv)
+ $('day').value=S.day;for(const k of['shuf','auto','dir'])$(k).setAttribute('aria-pressed',S[k]);chips();view==='Card'?card():view==='List'?list():days()}
+const go=d=>{S.day=String(d);save();shown=60;build();render()}
+$('lv').onclick=e=>{const b=e.target.closest('[data-l]');if(b){S.lv=b.dataset.l;go(S.day)}}
+$('dp').onclick=()=>go(S.day==='all'?30:Math.max(1,S.day-1));$('dn').onclick=()=>go(S.day==='all'?1:Math.min(30,+S.day+1))
+$('go').onclick=()=>{$('cover').hidden=true}
+$('gear').onclick=()=>{const h=$('set').hidden=!$('set').hidden;$('gear').setAttribute('aria-expanded',!h)}
+let tx=null,ty=0,sw=0
+$('card').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true})
+$('card').addEventListener('touchend',e=>{const t=e.changedTouches[0],x=t.clientX-tx;if(Math.abs(x)>55&&Math.abs(x)>2*Math.abs(t.clientY-ty)){sw=Date.now();x<0?done||move(1):move(-1)}},{passive:true})
+for(const v of['Card','List','Days'])$('t'+v).onclick=()=>{view=v;if(v==='Card')build(1);render()}
+$('day').onchange=e=>{S.day=e.target.value;save();shown=60;build();render()}
+$('chips').onclick=e=>{const b=e.target.closest('[data-f]');if(b){S.f=b.dataset.f;save();shown=60;build();render()}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say,b)})
+$('card').onclick=e=>{if(Date.now()-sw<400)return;const g=e.target.closest('[data-go]');if(g){S.f=g.dataset.go;save();build();return render()}if(!e.target.closest('button')&&!String(getSelection()))turn()}
+$('rate').onclick=e=>{const s=+e.target.dataset.s;if(s&&deck[at]){mark(deck[at],s);move(1)}}
+$('rows').onclick=e=>{const b=e.target.closest('[data-id]');if(b){mark(W.find(w=>w.id===b.dataset.id),+b.dataset.s);for(const x of b.parentNode.children)x.classList.toggle('cur',x===b)}}
+$('dg').onclick=e=>{const b=e.target.closest('[data-d]');if(b){S.day=b.dataset.d;S.f='all';save();view='Card';build();render();0}}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>{if(!done)move(1)}
+$('shuf').onclick=()=>{S.shuf=!S.shuf;save();build();render()};$('auto').onclick=()=>{S.auto=!S.auto;save();render();if(S.auto)sayNow()};$('dir').onclick=()=>{S.dir=!S.dir;flip=false;save();render()}
+$('q').oninput=()=>{shown=60;list()};$('more').onclick=()=>{shown+=60;list()}
+$('voice').onchange=e=>{S.voice=e.target.value;save();speak('Hello')};$('spd').value=S.spd;$('spd').onchange=e=>{S.spd=e.target.value;save()}
+addEventListener('keydown',e=>{if(!$('cover').hidden||view!=='Card'||e.ctrlKey||e.metaKey||e.altKey||/INPUT|SELECT/.test(e.target.tagName))return
+ if(e.key===' '){if(e.target.tagName==='BUTTON')return;e.preventDefault();turn()}else if(e.key==='ArrowRight'){if(!done)move(1)}else if(e.key==='ArrowLeft')move(-1);else if(/^[sS]$/.test(e.key))sayNow();else if(/^[123]$/.test(e.key)&&deck[at]&&!done){mark(deck[at],+e.key);move(1)}})
+async function sync(){if(!window.claude?.use)return
+ claude.use('tts').then(t=>{tts=t;fillV()}).catch(()=>{})
+ try{const[d,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(!d||!u)return;uid=await u.id();if(!uid)return
+  const s=await d.collection('data/users/'+uid).get(),mine=new Set(W.filter(w=>P[w.id]).map(key));let ch=false
+  for(const x of s.docs)for(const[k,v]of Object.entries(x.data().m||{}))if(!P[k]||P[k][1]<v[1]){P[k]=[v[0],v[1]];ch=true}
+  store=d;if(ch){ls('toeic-p',P);render()}mine.forEach(push)}catch(e){say('目前無法連到雲端進度，會先存在這台裝置。')}}
+$('bk').onclick=async()=>{const t=JSON.stringify(P);try{await navigator.clipboard.writeText(t);say('已複製，請貼到備忘錄保存。')}catch(e){$('rb').hidden=false;$('rt').value=t;$('rt').select();say('請手動複製框內文字。')}}
+$('rs').onclick=()=>{$('rb').hidden=!$('rb').hidden;$('rt').value=''}
+$('ro').onclick=()=>{try{const o=JSON.parse($('rt').value);let n=0;for(const[k,v]of Object.entries(o))if(Array.isArray(v)&&[1,2,3].includes(v[0])&&Number.isFinite(v[1])&&(!P[k]||P[k][1]<v[1])){P[k]=[v[0],v[1]];n++}ls('toeic-p',P);$('rb').hidden=true;render();say('已還原 '+n+' 個標記。')}catch(e){say('備份內容格式不正確。')}}
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})
+fillV()
+Promise.all(['core','800','900'].map(l=>fetch(l==='core'?'cards.json':`cards-${l}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>a.map(w=>(w.l=l,w))))).then(a=>{W=a.flat();$('day').innerHTML=Array.from({length:30},(_,i)=>`<option value="${i+1}">Day ${i+1}</option>`).join('')+'<option value="all">全部 30 天</option>';build();render();sync()}).catch(()=>{$('card').innerHTML='<p class="hint" style="margin:auto">單字載入失敗，請重新整理頁面。</p>'})
+}</script></body></html>
